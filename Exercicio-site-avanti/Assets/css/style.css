@@ -1,0 +1,45 @@
+@import url("reset.css");
+@import url("variables.css");
+
+
+
+body {
+  color: var(--text-color-dark);
+  min-height: 100vh;
+  display: grid;
+  flex-direction: column;
+}
+
+/** 
+ first screen header
+*/
+#fullscreen-header {
+    min-height: 100vh;
+    background-image: var(--bg-gradient);
+    color: var(--text-color-light);
+}
+
+#header-navigation {
+    position: absolute;
+    top:0;
+    bottom: 0;
+    right: 0;
+    min-width: 450px;
+    background: var(--bg-white);
+    padding: 40px;
+    color: var(--text-color-dark);
+    display: grid;
+}
+
+#header-navigation-main {
+    min-height: calc(100vh - 200px);
+    display: flex;
+}
+
+#header-navigation strong:hover, #header-navigation a:hover{
+    color: var(--text-color-hover)
+}
+
+#header-navigation-socialNetwork {
+    display: flex;
+}
